@@ -1,6 +1,6 @@
 # DCN Touch: multi-touch for external touchscreens on Mac
 
-**Your portable touchscreen only clicks on macOS? DCN Touch makes it scroll, zoom and swipe like a real touch device, on one screen or two at once.**
+**Your portable touchscreen only clicks on macOS? DCN Touch adds finger scrolling, pinch-to-zoom and gestures, on one touchscreen or two at once.**
 
 [**Website**](https://daicongnghe.github.io/dcn-touch/) · [**Free 7-day trial**](https://levietdai.gumroad.com/l/dcn-touch-trial) · [**Buy**](https://levietdai.gumroad.com/l/dcn-touch) · [**Download latest**](https://github.com/Daicongnghe/dcn-touch/releases/latest)
 
@@ -10,101 +10,106 @@
 
 ## The problem
 
-Plug a touchscreen monitor into a MacBook or Mac mini and macOS sees it as a plain pointing device. A tap becomes a click, and nothing more: no finger scrolling, no pinch-to-zoom, no right-click, no gestures. Most portable touchscreens are built for Windows and Android, where all of this just works.
+When you connect a USB touchscreen monitor to a Mac, macOS treats it as a basic pointing device. A tap works as a click, but finger scrolling, pinch-to-zoom, right-click and multi-finger gestures do not.
 
 ## What DCN Touch does
 
-DCN Touch is a small menu bar app. It talks to the monitor's touch controller, switches it into multi-touch mode, and turns what your fingers do into the actions a Mac already understands.
+DCN Touch is a small menu bar app. It asks the monitor's touch controller to report multiple fingers, then turns your touches into the clicks, scrolls and keyboard shortcuts macOS already uses.
 
-| Your fingers | What happens on the Mac |
+| Your fingers | Result |
 |---|---|
-| Tap | Click. A tap close to a small button lands on that button, so closing a window with a fingertip is easy. |
-| Double-tap | Double-click, to open files and folders |
-| Slide one finger | Scroll, with natural momentum |
-| Hold still, then drag | Select text, move files, drag windows and tabs |
-| Pinch with two fingers | Zoom in Safari, Chrome, Preview, Maps and more |
+| Tap | Click. A tap very close to a small button goes to that button. |
+| Double-tap | Double-click |
+| Slide one finger | Scroll, with momentum |
+| Hold still, then drag | Select text, drag files, move windows and tabs |
+| Pinch with two fingers | Zoom, in apps that support zooming |
 | Tap with two fingers | Right-click |
 | Three fingers left / right | Switch desktop (Space) |
 | Three fingers up / down | Mission Control / App Exposé |
-| Short swipe up from the bottom edge | Show the Dock, even in full screen |
+| Short swipe up from the bottom edge | Show the Dock |
 
-The pointer hides while you are using your fingers and comes back as soon as you touch the mouse or trackpad.
+The pointer is hidden while you use your fingers and returns when you use a mouse or trackpad.
 
-## Two touchscreens, one Mac
+## Two touchscreens at once
 
-With a 2-screen license, DCN Touch drives **two touchscreens at the same time**, and each screen controls its own display. Use one as a control panel and the other as a second workspace, or set up a dual-screen kiosk.
+With a 2-screen license, DCN Touch can handle **two touchscreens at the same time**, each one mapped to its own display.
 
-## Built to be easy to install
+## Other details
 
-- **Signed and notarized by Apple**: it opens like any App Store app, with no "unidentified developer" warning and no trip to Privacy & Security to force it open.
-- **Built-in calibration**: if touches land slightly off target, re-align the screen in under a minute from the menu.
-- **Updates itself**: new versions install from the menu in about a minute, keeping your license and calibration.
-- **English and Vietnamese** interface.
+- **Signed with a Developer ID and notarized**, so macOS opens it without a security warning.
+- **Calibration** from the menu if touches land slightly off target.
+- **Updates from the menu**, keeping your license and calibration.
+- Interface in **English and Vietnamese**.
 
 ## Compatibility
 
-**Tested touchscreens**
-- Arzopa A1t (ILITEK touch controller)
-- Sculptor MF156LR (Nile Firmware controller)
+**Touchscreens we have tested:**
+- Arzopa A1t
+- Sculptor MF156LR
 
-Other touchscreens with a standard USB multi-touch controller often work too. Use the free trial to check yours before buying. If yours doesn't work, [tell us](mailto:Daicongnghe2025@gmail.com) the model and we will try to add it.
+Other touchscreens that use a standard USB multi-touch controller may also work, but we cannot promise it. Please try the free trial with your own screen before buying. If your screen does not work, [email us](mailto:Daicongnghe2025@gmail.com) the model name.
 
 **Requirements**
-- macOS 13 Ventura or later
-- Apple silicon or Intel Mac
-- The touch USB connection plugged in: a full-featured USB-C cable, or a separate USB cable when the video goes over HDMI
+- macOS 13 Ventura or later, on Apple silicon or Intel
+- The touchscreen connected for both video and USB touch: a full-featured USB-C cable, or HDMI plus a USB cable for touch
+- DCN Touch does not add touch to a MacBook's built-in display.
 
 ## Install
 
 1. Download `DCNTouch-vX.X.dmg` from the [trial page](https://levietdai.gumroad.com/l/dcn-touch-trial) or the [latest release](https://github.com/Daicongnghe/dcn-touch/releases/latest).
 2. Open it and drag **DCN Touch** into **Applications**.
 3. Open DCN Touch from Applications. A hand icon appears in the menu bar.
-4. Allow the two permissions macOS asks for, in **System Settings → Privacy & Security**:
-   - **Accessibility**, to turn touches into clicks, scrolls and gestures;
-   - **Input Monitoring**, to read the touch controller.
-5. Touch the screen.
+4. Turn on the two permissions macOS asks for, under **System Settings → Privacy & Security**:
+   - **Accessibility**, so touches can be turned into clicks, scrolls and gestures;
+   - **Input Monitoring**, so the app can read the touch controller.
 
-DCN Touch starts by itself every time you log in. To remove it, choose **Uninstall DCN Touch…** from the hand menu: it stops, removes itself from login items and moves to the Bin.
+DCN Touch then starts automatically when you log in. To remove it, choose **Uninstall DCN Touch…** from the hand menu.
 
 ## Pricing
 
 | | |
 |---|---|
-| **Free trial** | 7 days, every feature unlocked, including two screens |
-| **1 screen** | $12, one-time |
-| **2 screens** | $29, one-time |
+| **Free trial** | 7 days, all features, including two screens |
+| **1 screen** | US$12, one-time payment |
+| **2 screens** | US$29, one-time payment |
 
-No subscription. Each license (seat) activates on one Mac. Reinstalling on the same Mac never uses up an activation.
+Payments and refunds are handled by Gumroad. Each license (seat) can be activated on one Mac. Reinstalling on the same Mac does not use another activation.
 
 ## Privacy
 
-DCN Touch reads touches from your touchscreen and nothing else. It goes online for only two things:
+DCN Touch processes touch input on your Mac only. It does not record your screen or keyboard and does not include analytics or advertising code.
 
-- **Checking for updates** on this GitHub page.
-- **Activating and renewing a Gumroad license**: the license key and an anonymous machine code are sent to the license server. The license renews automatically every 7 days and keeps working for up to 14 days without internet.
+The app connects to the internet for two purposes:
 
-No analytics, no tracking, and no screen or keyboard data leaves your Mac.
+- **Updates:** it downloads a version file from this GitHub repository.
+- **License activation and renewal** (Gumroad keys only): it sends your license key and a machine code generated from your Mac's hardware ID to our license server. The server checks the key with Gumroad and stores only a one-way fingerprint of the key (not the key itself), the machine codes activated with it, the license type, first and last check dates, and a partly hidden purchase email (for example `ab***@gmail.com`). Our hosting provider, Cloudflare, handles your IP address to deliver these requests; we do not store it. The license renews about every 7 days and keeps working for up to 14 days offline.
+
+To have your activation data deleted, email us.
 
 ## FAQ
 
 **Will it work with my touchscreen?**
-If it uses a standard USB multi-touch controller, probably. The trial is free and complete, so the quickest answer is to try it.
+It works with the models listed above. Other models may work. The free trial is the best way to check.
 
-**Do apps see real multi-touch?**
-Apps receive the same clicks, scrolls and zoom actions a trackpad produces. That is why everyday apps work with no setup.
+**Do apps receive real multi-touch?**
+No. Apps receive the same clicks, scrolls, zoom and keyboard actions a mouse or trackpad would send, which is why most apps work without setup.
 
-**I moved to a new Mac.**
+**I have a new Mac.**
 Reply to your purchase email and we will move your license.
 
 **Touches are slightly off.**
-Hand icon → *Calibrate touch…*, then tap the targets.
+Hand icon → *Calibrate touch…*
 
 ## Support
 
-Email **Daicongnghe2025@gmail.com**. Attaching the log file (hand icon → *Open log*) helps a lot.
+Email **Daicongnghe2025@gmail.com**. Attaching the log (hand icon → *Open log*) helps us help you.
+
+## Disclaimer
+
+DCN Touch is an independent product by Viet Dai Le (Đại Công Nghệ). It is not affiliated with, sponsored by or endorsed by Apple Inc., Arzopa, Sculptor or any touchscreen manufacturer. Apple, Mac, MacBook, macOS, Mission Control, Exposé and Safari are trademarks of Apple Inc. Other product names are trademarks of their respective owners and are used only to describe compatibility.
+
+The software is provided "as is", without warranty of any kind, to the extent permitted by applicable law. This does not limit any rights you have under consumer protection law.
 
 ---
 
-*This repository hosts the DCN Touch website and release downloads. The app itself is closed source.*
-
-*Keywords: touchscreen Mac, external touchscreen macOS, portable touch monitor MacBook, multi-touch, pinch to zoom, touch scrolling, dual touchscreen, UPDD alternative.*
+*This repository hosts the DCN Touch website and release downloads. The app's source code is not published here.*
