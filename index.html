@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DCN Touch</title>
 <meta name="claude:search" content="Product website for DCN Touch, a macOS menu-bar app that adds scrolling, pinch-to-zoom and gestures to external USB touchscreens. Visitors read the features, check tested screens, compare the 1-screen and 2-screen licenses and buy through Gumroad. A clean white Apple-style landing page with a looping demo video of portable touchscreens on a MacBook and a vertical introduction video with sound.">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#000000);--ink:light-dark(#1d1d1f,#f5f5f7);--mute:light-dark(#6e6e73,#a1a1a6);--line:light-dark(#d2d2d7,#2c2c2e);--soft:light-dark(#f5f5f7,#161617);--brand:light-dark(#0071e3,#2997ff);--acc:light-dark(#0071e3,#2997ff)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -208,10 +207,12 @@ th{font-size:14px;color:var(--mute);font-weight:600}
 <style>
 footer{background:var(--soft);color:var(--mute);border-top:1px solid var(--line);padding:28px max(5vw,16px);font-size:14px}
 footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+footer .legal{flex-basis:100%;font-size:12px;line-height:1.5}
 </style>
 <footer><div class="wrap">
-  <span>DCN Touch · made by Đại Công Nghệ (Viet Dai Le) · Signed and notarized by Apple</span>
-  <span><a href="mailto:Daicongnghe2025@gmail.com">Daicongnghe2025@gmail.com</a> · <a href="https://www.youtube.com/playlist?list=PL4NhG4dW011UDgiwCmxA7es8OnE5KfvT3">YouTube videos</a> · <a href="https://levietdai.gumroad.com/l/dcn-touch">Buy on Gumroad</a></span>
+  <span>DCN Touch · made by Đại Công Nghệ (Viet Dai Le) · Developer ID signed and notarized</span>
+  <span><a href="mailto:Daicongnghe2025@gmail.com">Daicongnghe2025@gmail.com</a> · <a href="https://www.youtube.com/playlist?list=PL4NhG4dW011UDgiwCmxA7es8OnE5KfvT3">YouTube videos</a> · <a href="https://levietdai.gumroad.com/l/dcn-touch">Buy on Gumroad</a> · <a href="terms.html">License Agreement</a> · <a href="privacy.html">Privacy Policy</a></span>
+  <span class="legal">DCN Touch is an independent product, not affiliated with or endorsed by Apple Inc. or any touchscreen maker. Apple, Mac and macOS are trademarks of Apple Inc.; other names belong to their owners and are used only to describe compatibility.</span>
 </div></footer>
 
 <script>
@@ -244,7 +245,7 @@ if(V.length){
 }
 
 const F=[
- ["Will it work with my touchscreen?","It is tested on the Arzopa A1t and Sculptor MF156LR. Most portable touchscreens use a standard USB multi-touch chip and should work. Install the free trial and check in a few minutes before you buy."],
+ ["Will it work with my touchscreen?","It is tested on the Arzopa A1t and Sculptor MF156LR. Other touchscreens that use a standard USB multi-touch chip may also work, but we can't guarantee it. Install the free trial and check in a few minutes before you buy."],
  ["Why does my touchscreen only click on a Mac?","macOS treats external touchscreens like a mouse, so you get clicks but no scrolling, zoom or gestures. DCN Touch reads the touch data itself and turns it into trackpad-style gestures."],
  ["How many Macs can I use one key on?","Each key activates twice: your Mac plus one reinstall or a move to a new Mac. Updating the app on the same Mac does not use an activation. Need more? Reply to your purchase email."],
  ["Does it need the internet?","Only once, to activate a key bought on Gumroad. After that it works offline."],

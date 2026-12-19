@@ -84,7 +84,7 @@ The app connects to the internet for two purposes:
 - **Updates:** it downloads a version file from this GitHub repository.
 - **License activation and renewal** (Gumroad keys only): it sends your license key and a machine code generated from your Mac's hardware ID to our license server. The server checks the key with Gumroad and stores only a one-way fingerprint of the key (not the key itself), the machine codes activated with it, the license type, first and last check dates, and a partly hidden purchase email (for example `ab***@gmail.com`). Our hosting provider, Cloudflare, handles your IP address to deliver these requests; we do not store it. The license renews about every 7 days and keeps working for up to 14 days offline.
 
-To have your activation data deleted, email us.
+To have your activation data deleted, email us. Full details: [Privacy Policy](https://daicongnghe.github.io/dcn-touch/privacy.html).
 
 ## FAQ
 
@@ -108,7 +108,7 @@ Email **Daicongnghe2025@gmail.com**. Attaching the log (hand icon → *Open log*
 
 DCN Touch is an independent product by Viet Dai Le (Đại Công Nghệ). It is not affiliated with, sponsored by or endorsed by Apple Inc., Arzopa, Sculptor or any touchscreen manufacturer. Apple, Mac, MacBook, macOS, Mission Control, Exposé and Safari are trademarks of Apple Inc. Other product names are trademarks of their respective owners and are used only to describe compatibility.
 
-The software is provided "as is", without warranty of any kind, to the extent permitted by applicable law. This does not limit any rights you have under consumer protection law.
+The software is provided "as is", without warranty of any kind, to the extent permitted by applicable law. This does not limit any rights you have under consumer protection law. Full terms: [License Agreement](https://daicongnghe.github.io/dcn-touch/terms.html).
 
 ---
 
