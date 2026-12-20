@@ -18,15 +18,22 @@ DCN Touch is a small menu bar app. It asks the monitor's touch controller to rep
 
 | Your fingers | Result |
 |---|---|
-| Tap | Click. A tap very close to a small button goes to that button. |
+| Tap | Click. A tap that just misses a small button lands on it. |
 | Double-tap | Double-click |
 | Slide one finger | Scroll, with momentum |
-| Hold still, then drag | Select text, drag files, move windows and tabs |
+| Hold still for half a second | Hold the mouse button: open Dock menus, drag tabs, files and windows, select text |
 | Pinch with two fingers | Zoom, in apps that support zooming |
 | Tap with two fingers | Right-click |
+| Tap twice with two fingers | Smart zoom |
+| Swipe in from the left / right edge | Back / forward |
 | Three fingers left / right | Switch desktop (Space) |
 | Three fingers up / down | Mission Control / App Exposé |
+| Four or five fingers: pinch / spread | Apps / show the desktop |
+| Four fingers left / right | Switch apps |
 | Short swipe up from the bottom edge | Show the Dock |
+| Swipe down from the top-right corner | Notification Center |
+
+Each gesture can be turned off in the menu bar under Gestures.
 
 The pointer is hidden while you use your fingers and returns when you use a mouse or trackpad.
 

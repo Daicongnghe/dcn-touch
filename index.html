@@ -221,13 +221,14 @@ const icon=(d)=>`<svg viewBox="0 0 56 56" aria-hidden="true"><rect width="56" he
 const dot=(x,y)=>`<circle cx="${x}" cy="${y}" r="5" fill="#fff"/>`;
 const ar=(d)=>`<path d="${d}" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
 const G=[
- ["Tap and double-tap",icon(dot(28,30)+'<circle cx="28" cy="30" r="12" stroke="#fff" stroke-width="2" fill="none" opacity=".6"/>'),"Click and open files. Taps near small buttons snap onto them, so close buttons are easy to hit."],
+ ["Tap and double-tap",icon(dot(28,30)+'<circle cx="28" cy="30" r="12" stroke="#fff" stroke-width="2" fill="none" opacity=".6"/>'),"Click and open files. A tap that just misses a small button lands on it, so tiny buttons are easier to hit."],
  ["Swipe to scroll",icon(dot(28,36)+ar("M28 30V14m-6 6 6-6 6 6")),"One finger scrolls pages with smooth momentum, like a phone."],
  ["Pinch to zoom",icon(dot(20,36)+dot(36,20)+ar("M14 42l-4 4m0 0v-6m0 6h6M42 14l4-4m0 0v6m0-6h-6")),"Zoom in Chrome, Safari, Preview, Photos and Maps."],
- ["Two-finger tap",icon(dot(22,30)+dot(34,30)),"Right-click where your first finger landed."],
- ["Drag windows and text",icon(dot(20,20)+ar("M24 24l14 14m0 0h-8m8 0v-8")),"Drag a title bar or tab to move it. Press and hold, then drag to select text."],
+ ["Two-finger tap",icon(dot(22,30)+dot(34,30)),"Right-click where your first finger landed. Tap twice with two fingers for smart zoom."],
+ ["Drag windows and text",icon(dot(20,20)+ar("M24 24l14 14m0 0h-8m8 0v-8")),"Drag a title bar or tab to move it. Hold still for half a second to hold the mouse button: open Dock menus, drag tabs and files, select text."],
  ["Three-finger swipes",icon(dot(16,28)+dot(28,28)+dot(40,28)+ar("M14 40h28m-6-5 6 5-6 5")),"Switch desktops, open Mission Control and App Exposé."],
- ["Edge swipes",icon(ar("M10 46h36")+dot(28,38)+ar("M28 32V18m-5 5 5-5 5 5")),"Swipe up from the bottom for the Dock, down from the top for the menu bar in full screen."],
+ ["Edge swipes",icon(ar("M10 46h36")+dot(28,38)+ar("M28 32V18m-5 5 5-5 5 5")),"Swipe in from the left or right edge to go back or forward. Swipe up from the bottom for the Dock, down from the top for the menu bar, down from the top-right corner for Notification Center."],
+ ["Four and five fingers",icon(dot(14,30)+dot(23,22)+dot(33,22)+dot(42,30)+ar("M14 44h28")),"Pinch to open Apps, spread to show the desktop, swipe sideways to switch apps."],
  ["Calibration",icon(ar("M28 14v28M14 28h28")+'<circle cx="28" cy="28" r="8" stroke="#fff" stroke-width="3" fill="none"/>'),"Tap five marks to line touches up with the picture, per screen."]
 ];
 document.getElementById('gestures-grid').innerHTML=G.map(g=>`<div class="card">${g[1]}<h3>${g[0]}</h3><p>${g[2]}</p></div>`).join('');
