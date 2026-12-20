@@ -228,7 +228,7 @@ const G=[
  ["Drag windows and text",icon(dot(20,20)+ar("M24 24l14 14m0 0h-8m8 0v-8")),"Drag a title bar or tab to move it. Hold still for half a second to hold the mouse button: open Dock menus, drag tabs and files, select text."],
  ["Three-finger swipes",icon(dot(16,28)+dot(28,28)+dot(40,28)+ar("M14 40h28m-6-5 6 5-6 5")),"Switch desktops, open Mission Control and App Exposé."],
  ["Edge swipes",icon(ar("M10 46h36")+dot(28,38)+ar("M28 32V18m-5 5 5-5 5 5")),"Swipe in from the left or right edge to go back or forward. Swipe up from the bottom for the Dock, down from the top for the menu bar, down from the top-right corner for Notification Center."],
- ["Four and five fingers",icon(dot(14,30)+dot(23,22)+dot(33,22)+dot(42,30)+ar("M14 44h28")),"Pinch to open Apps, spread to show the desktop, swipe sideways to switch apps."],
+ ["Ghost-touch protection",icon('<circle cx="28" cy="28" r="13" stroke="#fff" stroke-width="3" fill="none"/>'+ar("M19 37 37 19")),"Some touchscreens report phantom touches. DCN Touch learns where they appear and ignores them, so stray points don't scroll, zoom or click."],
  ["Calibration",icon(ar("M28 14v28M14 28h28")+'<circle cx="28" cy="28" r="8" stroke="#fff" stroke-width="3" fill="none"/>'),"Tap five marks to line touches up with the picture, per screen."]
 ];
 document.getElementById('gestures-grid').innerHTML=G.map(g=>`<div class="card">${g[1]}<h3>${g[0]}</h3><p>${g[2]}</p></div>`).join('');

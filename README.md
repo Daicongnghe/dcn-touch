@@ -28,12 +28,12 @@ DCN Touch is a small menu bar app. It asks the monitor's touch controller to rep
 | Swipe in from the left / right edge | Back / forward |
 | Three fingers left / right | Switch desktop (Space) |
 | Three fingers up / down | Mission Control / App Exposé |
-| Four or five fingers: pinch / spread | Apps / show the desktop |
-| Four fingers left / right | Switch apps |
 | Short swipe up from the bottom edge | Show the Dock |
 | Swipe down from the top-right corner | Notification Center |
 
 Each gesture can be turned off in the menu bar under Gestures.
+
+Some touchscreens report phantom ("ghost") touches. DCN Touch filters them: it learns the spots where they keep appearing, ignores points that line up with a real finger or stick to the border, and only scrolls, zooms or swipes when every finger is actually moving.
 
 The pointer is hidden while you use your fingers and returns when you use a mouse or trackpad.
 
