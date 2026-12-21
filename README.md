@@ -18,24 +18,30 @@ DCN Touch is a small menu bar app. It asks the monitor's touch controller to rep
 
 | Your fingers | Result |
 |---|---|
-| Tap | Click. A tap that just misses a small button lands on it. |
+| Tap | Click |
 | Double-tap | Double-click |
 | Slide one finger | Scroll, with momentum |
 | Hold still for half a second | Hold the mouse button: open Dock menus, drag tabs, files and windows, select text |
 | Pinch with two fingers | Zoom, in apps that support zooming |
 | Tap with two fingers | Right-click |
-| Tap twice with two fingers | Smart zoom |
 | Swipe in from the left / right edge | Back / forward |
 | Three fingers left / right | Switch desktop (Space) |
 | Three fingers up / down | Mission Control / App Exposé |
 | Short swipe up from the bottom edge | Show the Dock |
 | Swipe down from the top-right corner | Notification Center |
 
-Each gesture can be turned off in the menu bar under Gestures.
+Each gesture can be turned off in Settings → Gestures. Scroll speed and scroll direction can be changed there too.
 
 Some touchscreens report phantom ("ghost") touches. DCN Touch filters them: it learns the spots where they keep appearing, ignores points that line up with a real finger or stick to the border, and only scrolls, zooms or swipes when every finger is actually moving.
 
 The pointer is hidden while you use your fingers and returns when you use a mouse or trackpad.
+
+## Make it yours
+
+- **Touch effects:** a ring, a flame, an ice crystal, your own short text or your own icon appears where you touch. While you hold still, a line runs around it and fills up, then it flashes when the hold is ready. Pick the color and size; icons get their glow color automatically.
+- **Drawing mode (in development):** one finger draws instead of scrolling. Palm rejection ignores a hand resting on the screen. This mode is still being developed and improved.
+- **Pause touch** in one click from the menu bar.
+- **Stats:** touches and touch time per screen, today and over 7 days. Stored only on your Mac.
 
 ## Two touchscreens at once
 
