@@ -19,7 +19,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid 
 <main>
 <nav><a href="./">← DCN Touch</a> · <a href="terms.html">License Agreement</a></nav>
 <h1>Privacy Policy</h1>
-<div class="meta">DCN Touch · Last updated: 19 December 2026</div>
+<div class="meta">DCN Touch · Last updated: 23 December 2026</div>
 
 <p>This policy explains what data DCN Touch and its website handle, and why. The person responsible for this data is <b>Viet Dai Le</b> (Đại Công Nghệ), contact: <a href="mailto:Daicongnghe2025@gmail.com">Daicongnghe2025@gmail.com</a>.</p>
 
@@ -32,10 +32,10 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid 
 </ul>
 
 <h2>1. Data that stays on your Mac</h2>
-<p>The app reads touch input from your touchscreen and turns it into clicks, scrolls and gestures locally. It keeps its settings, calibration and license file in your user Library, and writes a diagnostic log to <code>~/Library/Logs/MultiTouchMac.log</code>. These files are not sent to us. If you email us the log for support, we use it only to solve your problem.</p>
+<p>The app reads touch input from your touchscreen and turns it into clicks, scrolls and gestures locally. It keeps its settings, calibration and license file in your user Library, and writes a diagnostic log to <code>~/Library/Logs/MultiTouchMac.log</code>. The log records where you touched and what kind of control was there (for example "button"), not its name or content. The date your free trial started is also kept in your Mac's Keychain. None of this is sent to us. If you email us the log for support, we use it only to solve your problem.</p>
 
 <h2>2. License activation and renewal</h2>
-<p>When you activate a Gumroad license key, and about every 7 days afterwards, the app sends your <b>license key</b> and a <b>machine code</b> to our license server. The machine code is generated from your Mac's hardware ID and does not contain your name. The server checks the key with Gumroad and stores:</p>
+<p>When you activate a Gumroad license key, and about every 7 days afterwards, the app sends your <b>license key</b>, a <b>machine code</b> and the app version to our license server. The machine code is generated from your Mac's hardware ID and does not contain your name. The server checks the key with Gumroad and stores:</p>
 <table>
 <tr><th>Data</th><th>Why</th></tr>
 <tr><td>A one-way fingerprint (hash) of your license key, not the key itself</td><td>To recognise the license</td></tr>
@@ -43,7 +43,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid 
 <tr><td>License type (1 or 2 screens)</td><td>To unlock the right features</td></tr>
 <tr><td>A partly hidden purchase email, e.g. <code>ab***@gmail.com</code></td><td>To help you if you contact us about your license</td></tr>
 </table>
-<p>The server runs on <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>, which handles your IP address to deliver the request. We do not store IP addresses.</p>
+<p>The server runs on <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>, which handles your IP address to deliver the request and to block floods of requests (counted for about a minute). We do not store IP addresses.</p>
 <p><b>Legal basis:</b> performance of our contract with you (providing the license you bought) and our legitimate interest in preventing license misuse.</p>
 <p><b>Retention:</b> for as long as the license exists, so it keeps working on your Mac. You can ask us to delete it at any time; this deactivates the license on your Macs.</p>
 

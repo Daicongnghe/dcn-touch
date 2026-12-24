@@ -39,7 +39,7 @@ The pointer is hidden while you use your fingers and returns when you use a mous
 ## Make it yours
 
 - **Touch effects:** a ring, a flame, an ice crystal, your own short text or your own icon appears where you touch. While you hold still, a line runs around it and fills up, then it flashes when the hold is ready. Pick the color and size; icons get their glow color automatically.
-- **Drawing mode (in development):** one finger draws instead of scrolling. Palm rejection ignores a hand resting on the screen. This mode is still being developed and improved.
+- **Drawing mode (in development):** one finger draws instead of scrolling. Palm rejection ignores a hand resting on the screen, both here and in everyday use. This part is still being developed and improved.
 - **Pause touch** in one click from the menu bar.
 - **Stats:** touches and touch time per screen, today and over 7 days. Stored only on your Mac.
 
